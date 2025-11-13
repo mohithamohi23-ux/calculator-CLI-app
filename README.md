@@ -1,5 +1,5 @@
 # 🧮 Calculator CLI App
-A simple command-line calculator built in Python for internship Task 1.
+A simple command-line calculator built in Python.
 ## 🚀 Features
 - Performs addition, subtraction, multiplication, and division
 - Handles division by zero errors
